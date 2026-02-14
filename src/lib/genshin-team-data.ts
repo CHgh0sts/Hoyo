@@ -167,9 +167,7 @@ export const WEAPON_TO_MATERIAL: Record<string, string> = {
   'skyward pride': 'decarabian', 'skyward harp': 'decarabian', 'the stringless': 'decarabian',
   // Mondstadt - Boreal Wolf [2,5]
   'aquila favonia': 'boreal_wolf', 'prototype rancour': 'boreal_wolf', 'cool steel': 'boreal_wolf',
-  'serpent spine': 'boreal_wolf', 'rainslasher': 'boreal_wolf', 'prototype starglitter': 'boreal_wolf',
-  'black tassel': 'boreal_wolf', 'memory of dust': 'boreal_wolf', 'solar pearl': 'boreal_wolf',
-  'mappa mare': 'boreal_wolf', 'compound bow': 'boreal_wolf', 'rust': 'boreal_wolf',
+  'rainslasher': 'boreal_wolf', 'solar pearl': 'boreal_wolf', 'rust': 'boreal_wolf',
   // Liyue - Aerosiderite [3,6]
   'iron sting': 'aerosiderite', 'skyrider sword': 'aerosiderite', 'luxurious sea-lord': 'aerosiderite',
   'luxurious sea lord': 'aerosiderite', 'prototype archaic': 'aerosiderite', 'serpent spine': 'aerosiderite',
@@ -178,12 +176,12 @@ export const WEAPON_TO_MATERIAL: Record<string, string> = {
   'memory of dust': 'aerosiderite', 'mappa mare': 'aerosiderite', 'cloudforged': 'aerosiderite',
   'compound bow': 'aerosiderite', 'fading twilight': 'aerosiderite',
   // Liyue - Guyun [1,4]
-  'primordial jade cutter': 'guyun', 'summit shaper': 'guyun', 'skyward blade': 'guyun',
+  'primordial jade cutter': 'guyun', 'summit shaper': 'guyun',
   // Liyue - Mist Veiled [2,5]
-  'primordial jade winged-spear': 'mist_veiled', 'calamity queller': 'mist_veiled', 'skyward spine': 'mist_veiled',
+  'primordial jade winged-spear': 'mist_veiled', 'calamity queller': 'mist_veiled',
   // Inazuma - Mask [3,6]
   'kagotsurube isshin': 'mask', 'engulfing lightning': 'mask', 'the catch': 'mask',
-  'kitain cross spear': 'mask', 'wavebreaker\'s fin': 'mask', "wavebreaker's fin": 'mask',
+  'kitain cross spear': 'mask', "wavebreaker's fin": 'mask',
   "kagura's verity": 'mask', 'polar star': 'mask',
   // Inazuma - Narukami [2,5]
   'mistsplitter reforged': 'narukami', 'haran geppaku futsu': 'narukami', 'thundering pulse': 'narukami',
@@ -204,7 +202,7 @@ export const WEAPON_TO_MATERIAL: Record<string, string> = {
   'ash-graven drinking horn': 'night_wind', "ash graven drinking horn": 'night_wind',
   "astral vulture's crimson plumage": 'night_wind', 'chain breaker': 'night_wind',
   'flower-wreathed feathers': 'night_wind', "rainbow serpent's rain bow": 'night_wind',
-  'moonweaver\'s dawn': 'far_north', "moonweaver's dawn": 'far_north',
+  "moonweaver's dawn": 'far_north',
   'master key': 'far_north', 'etherlight spindlelute': 'far_north',
 };
 
